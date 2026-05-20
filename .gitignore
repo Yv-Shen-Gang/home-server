@@ -35,3 +35,6 @@ go.work.sum
 *.idea
 go.sum
 go.mod
+
+home.proto
+dev.yaml

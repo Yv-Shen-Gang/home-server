@@ -1,0 +1,27 @@
+Mysql:
+  User: "root"
+  Password: "root"
+  Host: "127.0.0.1"
+  Port: 3306
+  Database: "2309A"
+Redis:
+  Addr: "127.0.0.1:6379"
+  Password: "root"
+  Database: 0
+Es:
+  Addr: "http://115.190.203.192:9200/"
+HYSmsSend:
+  Account: "C61910915"
+  Password: "71badbd592856078e01c4f681f772cab"
+DXBSmsSend:
+  User: "shnetu"
+  Password: "20060212qaz"
+RabbitMQ:
+  MQUrl: "amqp://2309A:2309A@115.190.203.192:5672/2309A"
+NacosService:
+  service_name: "product-service"
+  service_ip: "127.0.0.1"  # 替换为实际的服务器IP
+  service_port: 50051
+  group_name: "DEFAULT_GROUP"
+  weight: 1.0
+  enable: true
